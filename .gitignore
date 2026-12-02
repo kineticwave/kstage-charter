@@ -1,0 +1,29 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Cloned third-party repos (installed via scripts/setup_models.py)
+third_party/
+
+# Audio, datasets, outputs, and model weights (keep local, do not commit copyrighted tracks)
+data/
+models/
+checkpoints/
+outputs/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.zip
+
+# OS / Editor
+.DS_Store
+.vscode/
